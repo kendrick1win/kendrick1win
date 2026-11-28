@@ -1,6 +1,6 @@
 ## 🚀 Kendrick Lwin 
 
-#  I am passionate about how technology can positively impact the world. I hope to build software that can help people and solve real world problems!
+#  I am passionate about how technology can positively impact the world. 
 
 <h3>LinkedIn Profile</h3>
 <a href="https://www.linkedin.com/in/kendrick-lwin/"><img width="75px" alt="LinkedIn" title="LinkedIn" src="https://i.imgur.com/PXyIkWx.png"/></a>
